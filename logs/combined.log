@@ -1,0 +1,217 @@
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-19T14:02:28.914Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-19T14:02:28.917Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-19T14:02:28.918Z"}
+{"ip":"::1","level":"info","message":"GET /upload","timestamp":"2025-08-19T14:02:34.008Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-19T14:02:37.779Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-19T14:03:05.261Z","userAgent":"curl/8.7.1"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-19T14:03:10.819Z","userAgent":"node"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-19T14:03:10.825Z","userAgent":"node"}
+{"ip":"::1","level":"info","message":"POST /api/v1/auth/register","timestamp":"2025-08-19T14:03:10.839Z","userAgent":"node"}
+{"ip":"::1","level":"info","message":"POST /api/v1/sessions","timestamp":"2025-08-19T14:03:10.924Z","userAgent":"node"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-19T14:14:16.502Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-19T14:14:16.505Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-19T14:14:16.505Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-19T14:14:19.994Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-19T14:14:21.188Z","userAgent":"curl/8.7.1"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-19T14:14:26.156Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-19T14:14:30.088Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-19T14:21:05.938Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-19T15:43:21.779Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-19T15:43:21.782Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-19T15:43:21.782Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-19T15:43:26.455Z","userAgent":"curl/8.7.1"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-19T15:43:44.152Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-19T15:44:38.726Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-19T15:44:38.728Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-19T15:44:38.728Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-19T15:44:43.380Z","userAgent":"curl/8.7.1"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-19T16:02:22.502Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-19T16:02:26.101Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-19T16:28:51.260Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-19T16:28:51.784Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-19T16:54:13.875Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-19T16:54:13.878Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-19T16:54:13.878Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-19T16:54:18.525Z","userAgent":"curl/8.7.1"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-19T16:55:27.749Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-19T16:55:39.970Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-19T16:55:40.573Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-19T17:00:27.537Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-19T17:00:27.539Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-19T17:00:27.539Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-19T17:00:32.171Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-19T17:02:48.107Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-19T17:02:48.110Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-19T17:02:48.110Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-19T17:02:52.796Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-19T23:31:30.801Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-19T23:31:30.804Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-19T23:31:30.804Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-19T23:31:35.454Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-19T23:38:07.767Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-19T23:38:07.770Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-19T23:38:07.771Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-19T23:46:02.952Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-19T23:46:30.424Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-19T23:46:30.426Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-19T23:46:30.426Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-19T23:46:35.083Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T01:31:51.853Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T01:31:51.856Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T01:31:51.857Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T01:31:57.598Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T01:31:57.601Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T01:31:57.601Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T01:32:26.884Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T01:32:26.887Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T01:32:26.887Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-20T01:32:31.611Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T01:32:35.267Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T01:32:35.270Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T01:32:35.270Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T01:35:00.181Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T01:35:00.184Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T01:35:00.184Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T01:51:39.165Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T01:51:39.168Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T01:51:39.168Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-20T01:51:43.826Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T01:51:49.373Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T01:51:49.376Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T01:51:49.376Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-20T01:52:54.118Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T01:53:58.792Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T01:53:58.795Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T01:53:58.795Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T02:04:18.363Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T02:04:18.365Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T02:04:18.366Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-20T02:04:23.043Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T02:04:26.837Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T02:04:26.840Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T02:04:26.840Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T02:05:10.658Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T02:05:10.662Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T02:05:10.662Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T02:06:57.492Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T02:06:57.494Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T02:06:57.494Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-20T02:07:02.180Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T02:07:06.812Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T02:07:06.814Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T02:07:06.814Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T03:20:07.409Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T03:20:07.412Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T03:20:07.412Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-20T03:20:12.058Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T03:20:16.423Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T03:20:16.428Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T03:20:16.428Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T03:20:53.557Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T03:20:53.561Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T03:20:53.561Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T04:08:45.082Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T04:08:45.087Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T04:08:45.087Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-20T04:08:49.591Z","userAgent":"curl/8.7.1"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-20T04:08:52.922Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T04:08:54.692Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T04:08:54.697Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T04:08:54.697Z"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-20T04:09:17.285Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"ip":"::1","level":"info","message":"GET /","timestamp":"2025-08-20T04:09:18.075Z","userAgent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T12:04:11.361Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T12:04:11.365Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T12:04:11.365Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-20T12:04:15.881Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T12:05:10.759Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T12:05:10.763Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T12:05:10.764Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T14:05:43.481Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T14:05:43.484Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T14:05:43.484Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-20T14:05:48.067Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-20T14:05:52.603Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-20T14:05:52.607Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-20T14:05:52.607Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:17:28.573Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:17:28.576Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:17:28.576Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-21T00:17:33.202Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:17:36.314Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:17:36.316Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:17:36.316Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:17:36.568Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:17:36.570Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:17:36.570Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:29:11.359Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:29:11.362Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:29:11.362Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-21T00:29:16.037Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:29:19.223Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:29:19.226Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:29:19.226Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:31:52.587Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:31:52.589Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:31:52.590Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-21T00:31:57.302Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:32:00.635Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:32:00.638Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:32:00.638Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:33:51.232Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:33:51.235Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:33:51.235Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-21T00:33:55.960Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:33:58.946Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:33:58.949Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:33:58.949Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:43:15.048Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:43:15.050Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:43:15.050Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-21T00:43:19.677Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:43:22.831Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:43:22.834Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:43:22.835Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:45:16.181Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:45:16.184Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:45:16.184Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-21T00:45:20.859Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:45:24.151Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:45:24.154Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:45:24.154Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:48:19.481Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:48:19.484Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:48:19.484Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-21T00:48:24.161Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:48:27.382Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:48:27.384Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:48:27.385Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:52:07.740Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:52:07.742Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:52:07.743Z"}
+{"ip":"::1","level":"info","message":"GET /health","timestamp":"2025-08-21T00:52:12.354Z","userAgent":"curl/8.7.1"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:52:15.511Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:52:15.515Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:52:15.515Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:52:15.644Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:52:15.647Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:52:15.647Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:55:18.256Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:55:18.261Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:55:18.261Z"}
+{"level":"info","message":"局域网访问: http://0.0.0.0:3000/health","timestamp":"2025-08-21T00:55:18.261Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:55:30.509Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:55:30.513Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:55:30.514Z"}
+{"level":"info","message":"局域网访问: http://0.0.0.0:3000/health","timestamp":"2025-08-21T00:55:30.514Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:55:37.365Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:55:37.368Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:55:37.368Z"}
+{"level":"info","message":"局域网访问: http://0.0.0.0:3000/health","timestamp":"2025-08-21T00:55:37.368Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T00:55:48.885Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T00:55:48.890Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T00:55:48.890Z"}
+{"level":"info","message":"局域网访问: http://0.0.0.0:3000/health","timestamp":"2025-08-21T00:55:48.890Z"}
+{"level":"info","message":"数据库初始化成功","timestamp":"2025-08-21T01:07:22.759Z"}
+{"level":"info","message":"服务器启动成功，端口: 3000","timestamp":"2025-08-21T01:07:22.770Z"}
+{"level":"info","message":"健康检查: http://localhost:3000/health","timestamp":"2025-08-21T01:07:22.770Z"}
